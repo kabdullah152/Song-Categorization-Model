@@ -1,0 +1,7 @@
+streamlit
+transformers
+torch
+spotipy
+lyricsgenius
+python-dotenv
+pandas
